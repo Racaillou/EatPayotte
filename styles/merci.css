@@ -1,0 +1,34 @@
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Poppins', sans-serif; }
+
+header {
+    background-color: #000; color: white; padding: 15px 30px;
+    position: fixed; width: 100%; top: 0; z-index: 1000;
+}
+.logo { font-size: 1.5rem; font-weight: 700; color: #fff; text-decoration: none; }
+
+body { 
+    background-color: #f4f4f4; padding-top: 80px; 
+    display: flex; justify-content: center; align-items: center; 
+    min-height: 100vh;
+}
+
+.confirmation-container {
+    background: white; width: 100%; max-width: 500px;
+    padding: 40px 30px; border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.05);
+    text-align: center;
+}
+
+.success-icon { font-size: 5rem; color: #2E8B57; margin-bottom: 20px; }
+h1 { color: #333; margin-bottom: 15px; }
+p { color: #666; margin-bottom: 10px; font-size: 1.1rem; }
+.delivery-note { font-weight: 600; color: #2E8B57; margin-top: 20px; }
+
+.back-to-menu-btn {
+    display: inline-block; margin-top: 30px;
+    background-color: #333; color: white;
+    text-decoration: none; font-weight: 600;
+    padding: 12px 30px; border-radius: 30px;
+    transition: background-color 0.2s;
+}
+.back-to-menu-btn:hover { background-color: #555; }

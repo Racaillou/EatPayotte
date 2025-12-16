@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Eat'Payotte - Panier</title>
+    <link rel="stylesheet" href="styles/panier.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <a href="index.html" class="logo"><i class="fas fa-utensils"></i> Eat’Payotte</a>
+    </header>
+
+    <div class="cart-container">
+        <h2>Votre commande</h2>
+        
+        <div class="cart-items">
+            <div class="item">
+                <div class="item-info"><h4>Sandwich Poulet Curry</h4><span class="qty">x1</span></div>
+                <div class="item-price">3.50€</div>
+            </div>
+             <div class="item">
+                <div class="item-info"><h4>PastaBox Carbonara</h4><span class="qty">x1</span></div>
+                <div class="item-price">4.50€</div>
+            </div>
+            <div class="item">
+                <div class="item-info"><h4>Coca-Cola</h4><span class="qty">x1</span></div>
+                <div class="item-price">1.20€</div>
+            </div>
+        </div>
+
+        <div class="summary">
+            <div class="row">
+                <span>Total</span>
+                <span class="total-price">9.20€</span>
+            </div>
+        </div>
+
+        <form action="merci.html">
+            
+            <div class="delivery-info">
+                <label for="salle"><i class="fas fa-map-marker-alt"></i> Où doit-on vous livrer ?</label>
+                <input type="text" id="salle" placeholder="Ex: Salle B203..." class="room-input" required>
+                <small>Assurez-vous d'être présent dans la salle à l'arrivée du livreur.</small>
+            </div>
+
+            <button type="submit" class="pay-btn">Commander maintenant</button>
+        
+        </form>
+        <a href="menu.html" class="back-link">J'ai oublié un truc !</a>
+    </div>
+</body>
+</html>
